@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #395cc4;
+}
+img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    animation-name: zoom;
+    animation-duration: 10s;
+}
+h1 {
+    color: #7593ee;
+}
+.card {
+    background-color: #01144d;
+    width: 800px;
+    height: 400px;
+    text-align: center;
+    margin: auto;
+    margin-top: 75px;
+}
+.flex {
+    display: flex;
+    justify-content: center;
+}
+fieldset {
+    justify-content: center;
+    background-color: #cad3ee;
+    width: 200px;
+    height: 300px;
+    margin: 10px;
+    padding: 8px;
+    border: 3px solid #ffffff;
+    animation-name: up;
+    animation-duration: 10s;
+}
+legend, p {
+    text-align: center;
+}
+img:hover {
+    transform: rotate(360deg);
+    transition: 15s;
+}
+fieldset:hover {
+    transform: translate(220px);
+    transition: 3s;
+}
+@keyframes zoom {
+    from {
+        border-radius: 50%;
+        width: 120px;
+        height: 120px;
+    }
+    to {
+        border-radius: 10%;
+        width: 200px;
+        height: 200px
+    }
+}
+@keyframes up {
+    from {
+        width: 200px;
+        height: 300px;
+    }
+    to {
+        width: 280px;
+        height: 400px;
+    }
+}
+
